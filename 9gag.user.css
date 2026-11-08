@@ -3,7 +3,7 @@
 @namespace      github.com/ush-ruff
 @homepageURL    https://github.com/ush-ruff/9gag-Gradient-Dark-Revamped
 @updateURL      https://github.com/ush-ruff/9gag-Gradient-Dark-Revamped/raw/main/9gag.user.css
-@version        2.33.5
+@version        2.33.6
 @description    A better looking dark theme for 9gag.
 @author         ushruff
 @license        GNU GPLv3
@@ -2300,6 +2300,7 @@
     img, video {
       box-sizing: border-box;
       width: auto !important;
+      min-width: 500px;
       height: auto !important;
       max-width: max-content !important;
       min-height: auto !important;
