@@ -3,7 +3,7 @@
 @namespace      github.com/ush-ruff
 @homepageURL    https://github.com/ush-ruff/9gag-Gradient-Dark-Revamped
 @updateURL      https://github.com/ush-ruff/9gag-Gradient-Dark-Revamped/raw/main/9gag.user.css
-@version        2.33.9
+@version        2.33.10
 @description    A better looking dark theme for 9gag.
 @author         ushruff
 @license        GNU GPLv3
@@ -667,6 +667,50 @@
     font-size: 1.25rem;
     font-weight: 300;
     padding: 0.5em 0.75em;
+  }
+
+  #container .search-results__title {
+    color: var(--cl-400);
+  }
+  
+  #container .safe-search-chip {
+    background-color: var(--bg-450);
+    border-color: var(--bg-450);
+    color: var(--cl-500);
+  }
+  
+  #container .search-results__popover {
+    background-color: var(--bg-500);
+    border: 1px solid var(--bg-500);
+    border-radius: var(--br);
+    
+    .safe-search-panel {
+      color: var(--cl-500);
+    }
+    
+    .safe-search-panel__helper {
+      color: var(--cl-800);
+    }
+    
+    .safe-search-panel__link {
+      color: var(--blue-light);
+    }
+    
+    .safe-search-panel__switch {
+      background-color: var(--bg-300);
+    }
+    
+    .safe-search-panel__knob {
+      background-color: var(--cl-500);
+    }
+    
+    .safe-search-panel__switch--on {
+      background-color: var(--blue-light);
+      
+      .safe-search-panel__knob {
+        background-color: var(--cl-100);
+      }
+    }
   }
   
   /* ---- Popup Menus ---- */
